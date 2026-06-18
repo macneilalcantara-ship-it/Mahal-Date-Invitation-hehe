@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Date Invitation ❤️</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#fff5f7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    max-width:400px;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+button{
+    background:#e91e63;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:16px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+    <h1>❤️ Hi Mahal ❤️</h1>
+    <p>Gusto sana kitang yayain sa date.</p>
+    <p><strong>📅 June 20, 2026</strong></p>
+    <p>Sana makasama kita at magkaroon tayo ng magandang oras na magkasama. 🥰</p>
+
+    <button onclick="acceptDate()">Yes, sasama ako ❤️</button>
+
+    <p id="message"></p>
+</div>
+
+<script>
+function acceptDate(){
+    document.getElementById("message").innerHTML =
+    "Yay! ❤️ Excited na akong makasama ka. Salamat, mahal! 🥰";
+}
+</script>
+</body>
+</html>
